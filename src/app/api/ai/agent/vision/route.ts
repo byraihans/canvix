@@ -5,7 +5,7 @@ import { getSessionUser } from '@/lib/auth/session'
 import { critiqueWithVision } from '@/lib/agent/vision'
 
 export const runtime = 'nodejs'
-export const maxDuration = 120
+export const maxDuration = 300
 
 // ─────────────────────────────────────────────────────────────
 // POST /api/ai/agent/vision — Phase 7 visual critique.
